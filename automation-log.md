@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-06 01:38:13 CET
+Last run: 2026-12-07 01:43:21 CET
 
-Added 2026.12.01 from GitHub AI agents: hproxy-com/free-proxy-list
-Source: https://github.com/hproxy-com/free-proxy-list
+Added 2026.12.02 from GitHub AI agents: google-gemini/gemini-cli
+Source: https://github.com/google-gemini/gemini-cli
