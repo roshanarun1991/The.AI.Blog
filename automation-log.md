@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-07 01:43:21 CET
+Last run: 2026-12-08 07:16:59 CET
 
-Added 2026.12.02 from GitHub AI agents: google-gemini/gemini-cli
-Source: https://github.com/google-gemini/gemini-cli
+Added 2026.12.03 from GitHub coding agents: multica-ai/multica
+Source: https://github.com/multica-ai/multica
