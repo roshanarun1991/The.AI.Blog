@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-17 07:42:34 CET
+Last run: 2026-12-17 23:35:31 CET
 
-Added 2026.12.06 from GitHub coding agents: nexu-io/opentv
-Source: https://github.com/nexu-io/opentv
+Added 2026.12.07 from GitHub MCP tools: labsai/EDDI
+Source: https://github.com/labsai/EDDI
