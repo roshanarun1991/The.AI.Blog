@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-17 23:35:31 CET
+Last run: 2026-12-18 02:49:29 CET
 
-Added 2026.12.07 from GitHub MCP tools: labsai/EDDI
-Source: https://github.com/labsai/EDDI
+Added 2026.12.08 from GitHub MCP tools: RevylAI/revyl-cli
+Source: https://github.com/RevylAI/revyl-cli
