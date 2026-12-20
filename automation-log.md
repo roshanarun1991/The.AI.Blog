@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-19 22:45:54 CET
+Last run: 2026-12-20 01:11:03 CET
 
-Added 2026.12.11 from GitHub coding agents: openbot-hub/openbot
-Source: https://github.com/openbot-hub/openbot
+Added 2026.12.12 from GitHub RAG apps: virgiliojr94/book-to-skill
+Source: https://github.com/virgiliojr94/book-to-skill
