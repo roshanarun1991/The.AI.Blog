@@ -1,6 +1,6 @@
 # Automation log
 
-Last run: 2026-12-25 00:17:09 CET
+Last run: 2026-12-25 04:28:47 CET
 
-Added 2026.12.22 from GitHub MCP tools: zeikar/iki
-Source: https://github.com/zeikar/iki
+Added 2026.12.23 from GitHub coding agents: mksglu/context-mode
+Source: https://github.com/mksglu/context-mode
